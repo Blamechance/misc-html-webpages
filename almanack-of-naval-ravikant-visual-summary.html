@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Almanack of Naval Ravikant - A Visual Summary</title>
+    <style>
+        @page {
+            size: A3 portrait;
+            margin: 0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: white;
+            color: #1a1a1a;
+            line-height: 1.4;
+            width: 297mm;
+            height: 420mm;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .page {
+            width: 297mm;
+            height: 420mm;
+            padding: 10mm 12mm;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            text-align: center;
+            padding-bottom: 5mm;
+            border-bottom: 3px solid #1a1a1a;
+            margin-bottom: 6mm;
+        }
+
+        h1 {
+            font-size: 26pt;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 2mm;
+            color: #1a1a1a;
+        }
+
+        .subtitle {
+            font-size: 11pt;
+            color: #666;
+            font-weight: 300;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8mm;
+            flex: 1;
+        }
+
+        .column {
+            display: flex;
+            flex-direction: column;
+            gap: 5mm;
+        }
+
+        .section {
+            page-break-inside: avoid;
+            margin-bottom: 6mm;
+        }
+
+        h2 {
+            font-size: 14pt;
+            font-weight: 700;
+            margin-bottom: 3mm;
+            color: #1a1a1a;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 2px solid #d4af37;
+            padding-bottom: 2mm;
+        }
+
+        .insight-card {
+            margin-bottom: 3mm;
+            page-break-inside: avoid;
+        }
+
+        .insight-title {
+            font-weight: 600;
+            font-size: 9.5pt;
+            margin-bottom: 1.5mm;
+            color: #1a1a1a;
+        }
+
+        .insight-text {
+            font-size: 8.5pt;
+            color: #444;
+            line-height: 1.45;
+        }
+
+        .principle-box {
+            background: #f8f8f8;
+            padding: 4mm;
+            border-left: 3px solid #d4af37;
+            margin: 3mm 0;
+            page-break-inside: avoid;
+        }
+
+        .principle-text {
+            font-style: italic;
+            color: #2a2a2a;
+            font-size: 9pt;
+            line-height: 1.5;
+        }
+
+        .heuristic-item {
+            margin-bottom: 2.5mm;
+            font-size: 8.5pt;
+            line-height: 1.45;
+            page-break-inside: avoid;
+            display: flex;
+            gap: 2mm;
+        }
+
+        .heuristic-number {
+            font-weight: 700;
+            color: #d4af37;
+            min-width: 5mm;
+            flex-shrink: 0;
+        }
+
+        .heuristic-content {
+            flex: 1;
+        }
+
+        .heuristic-content strong {
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+
+        .footer {
+            text-align: center;
+            padding-top: 4mm;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 4mm;
+            font-size: 7.5pt;
+            color: #888;
+        }
+
+        .highlight {
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+
+        .mental-model-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3mm;
+            margin-top: 2mm;
+        }
+
+        .model-item {
+            background: #fafafa;
+            padding: 3mm;
+            border: 1px solid #e8e8e8;
+            page-break-inside: avoid;
+        }
+
+        .model-title {
+            font-weight: 600;
+            font-size: 8.5pt;
+            color: #1a1a1a;
+            margin-bottom: 1mm;
+        }
+
+        .model-text {
+            font-size: 7.5pt;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="header">
+            <h1>The Almanack of Naval Ravikant</h1>
+            <p class="subtitle">Wealth, Knowledge, Judgment & Mental Models</p>
+        </div>
+
+        <div class="columns">
+            <div class="column">
+                <div class="section">
+                    <h2>Develop Specific Knowledge</h2>
+                    
+                    <div class="insight-card">
+                        <div class="insight-title">Follow Your Obsessions and Pursue Genuine Curiosity</div>
+                        <div class="insight-text">
+                            Specific Knowledge cannot be taught or trained. It is aligned with fundamentally individual talents, interests and characteristics.  
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Find Through Action; Build Through Experience</div>
+                        <div class="insight-text">
+                            Start with your natural talents, and then live life in the arena. You can't be too deliberate in developing SK. It is often highly technical, creative or adjacent to the bleeding edge/unknown.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Escape Competition Through Authenticity</div>
+                        <div class="insight-text">
+                            Being authentic means facing no competition, as no-one can compete with you at being you. Develop your various niches and specialise in being you.
+                        </div>
+                    </div>
+
+                    <div class="principle-box">
+                        <div class="principle-text">
+                            "Building Specific Knowledge will feel like play to you, but looks like work to others."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Seek Leverage</h2>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Force Multiplier</div>
+                        <div class="insight-text">
+                            Leverage is the force multiplier of the world, allowing for non-linear outsized returns. 
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Permissionless Leverage</div>
+                        <div class="insight-text">
+                            Code, media, capital, and labor. The best forms require no permission — create products that work while you sleep, and have no marginal cost of replication. 
+                        </div>
+                    </div>
+
+                    <div class="principle-box">
+                        <div class="principle-text">
+                            "Earn with your mind, not your time. Keep. Building."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Build Judgment</h2>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Judgment Over Hard Work</div>
+                        <div class="insight-text">
+                            Leverage magnifies judgment. One correct decision can be worth thousands of hours of effort. Focus on making better decisions, not just working harder.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Learn the Basics from Every Field</div>
+                        <div class="insight-text">
+                            Study microeconomics, game theory, psychology, persuasion, ethics, mathematics, and computers. The foundations rarely change and compound over time.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Skin in the Game</div>
+                        <div class="insight-text">
+                            Real judgment comes from active participation and consequences. Consider wisdom from other active participants, but not when they are just sharing their lottery tickets. 
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="section">
+                    <h2>Career Principles</h2>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Getting Lucky</div>
+                        <div class="heuristic-item">
+                            <div class="heuristic-content"><strong>1. Luck From Motion: </strong>You create more surface area for luck to manifest, through persistence, hard work, hustle, and motion.</div>
+                        </div>
+
+                        <div class="heuristic-item">
+                            <div class="heuristic-content"><strong>2. Perceptive/Sensitive To Luck: </strong>If you are skilled and attuned in a domain, you can recognise lucky breaks (opportunities) where others don't.</div>
+                        </div>
+
+                        <div class="heuristic-item">
+                            <div class="heuristic-content"><strong>3. Attracting Luck: </strong>You are positioned as the kind of person or brand where opportunity seeks you out, because of your reputation, credibility, or consistency.</div>
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Optimise for Wealth and Freedom, Not Money or Status </div>
+                        <div class="insight-text">
+                            Wealth are assets that earn while you sleep — this provides you Freedom.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Play Long-Term Games with Long-Term People</div>
+                        <div class="insight-text">
+                            Earn Trust and seek aligned relationships that will compound over decades. Consistent cooperation trumps short-term opportunitism. 
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Embrace Accountability</div>
+                        <div class="insight-text">
+                            Take business risks under your own name. Society rewards public accountability with responsibility, equity, and leverage.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Learn to sell, learn to build.</div>
+                        <div class="insight-text">
+                            Learn to sell, learn to build. If you can do both, you will be unstoppable. 
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Productize Yourself</div>
+                        <div class="insight-text">
+                            Package your unique skills into systems or products that generate value independently of your time.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="section">
+                    <h2>Mental Models</h2>
+
+                    <div class="mental-model-grid">
+                        <div class="model-item">
+                            <div class="model-title">Tit-For-Tat</div>
+                            <div class="model-text">Recognise iterated Prisoner's Dilemmas. Be nice, retaliatory, forgiving, and clear. Build Reputation within networks (memory).</div>
+                        </div>
+
+                        <div class="model-item">
+                            <div class="model-title">If You Can't Decide, The Answer Is Probably No</div>
+                            <div class="model-text"> Modern society is full of options. Lack of conviction is a quick path to regretful decisions.</div>
+                        </div>
+
+                        <div class="model-item">
+                            <div class="model-title">Inversion</div>
+                            <div class="model-text">Instead of asking how to succeed, ask how to fail and avoid those outcomes. e.g “What would guarantee failure?”, “What’s preventing me from achieving the goal?”</div>
+                        </div>
+
+                        <div class="model-item">
+                            <div class="model-title">Principal-Agent Problem</div>
+                            <div class="model-text">Align ownership and incentives to drive behaviour. People will always act in their own interest. </div>
+                        </div>
+
+                        <div class="model-item">
+                            <div class="model-title">Run Uphill</div>
+                            <div class="model-text">If you have two choices to make, and they’re relatively equal, take the path more difficult and more painful in the short term. This optimises for long-term gain (compounding interest). </div>
+                        </div>
+
+                        <div class="model-item">
+                            <div class="model-title">Falsifiability</div>
+                            <div class="model-text">If it doesn’t make falsifiable predictions, it’s not science. A claim or theory must be testable in a way that could prove it wrong.</div>
+                        </div>
+
+                        <div class="model-item">
+                            <div class="model-title">Pareto Principle (80:20 Rule)</div>
+                            <div class="model-text">Roughly 80% of results come from 20% of inputs, efforts, or resources. Identify the vital few, that contributes to the majority.</div>
+                        </div>
+
+                        <div class="model-item">
+                            <div class="model-title">The Narrative Fallacy</div>
+                            <div class="model-text">Be skeptical of neat explanations developed in hindsight. We often retrofit narratives towards results, mistaking correlation or coincidence for intent or design.</div>
+                        </div>
+                    </div>
+                    
+
+                    <div class="principle-box">
+                        <div class="principle-text">
+                            "Recall compressed learnings through mental models, but discard memory and biases for important decisions. Do not confuse the map for the territory."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Learning Strategy</h2>
+
+                    <div class="insight-card">
+                        <div class="insight-title">When Inspired, Act Immediately</div>
+                        <div class="insight-text">
+                            Inspiration is temporary and lowers activation energy. Act within moments of genius, inspiration and motivation, or it won't happen at all.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Follow Curiosity</div>
+                        <div class="insight-text">
+                            Your genuine interests lead to specific knowledge others cannot replicate
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Life Is Lived In The Arena</div>
+                        <div class="insight-text">
+                            Develop enough experience to reveal patterns and opportunities for leverage and Specic Knowledge.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Read to Learn, Not to Finish</div>
+                        <div class="insight-text">
+                            Don't treat books as obligations. Read what fascinates you until you love reading. Skip freely, re-read the great ones.
+                        </div>
+                    </div>
+
+                    <div class="insight-card">
+                        <div class="insight-title">Clear Thinking = Clear Writing</div>
+                        <div class="insight-text">
+                            Learn to think clearly by learning to write clearly. Writing forces you to organize and clarify your thoughts.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Other Decision-Making Heuristics</h2>
+
+                    <div class="heuristic-item">
+                        <span class="heuristic-number">1.</span>
+                        <div class="heuristic-content"><strong>Choose Partners Wisely</strong> — Intelligence, energy, and integrity. The last is non-negotiable.</div>
+                    </div>
+
+                    <div class="heuristic-item">
+                        <span class="heuristic-number">2.</span>
+                        <div class="heuristic-content"><strong>Ignore Status Games</strong> — Create wealth through positive-sum games, not zero-sum status competition.</div>
+                    </div>
+
+                    <div class="heuristic-item">
+                        <span class="heuristic-number">3.</span>
+                        <div class="heuristic-content"><strong>Think Long-Term</strong> — All good things in life are compounding. Significant returns come from compound interest over extended time horizons.</div>
+                    </div>
+
+                    <div class="heuristic-item">
+                        <span class="heuristic-number">4.</span>
+                        <div class="heuristic-content"><strong>Value Time Above All</strong> — You can get more money. You cannot get more time. Optimize for freedom.</div>
+                    </div>
+
+
+                    <div class="principle-box">
+                        <div class="principle-text">
+                            "Seek wealth, not money or status. Wealth rfers to assets that earn while you sleep. Money transfers time and wealth. Status is your social hierarchy position."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
